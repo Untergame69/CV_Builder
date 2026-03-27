@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-03-27T16:44:31.625794",
+  "entreprise": "servier",
+  "regeneration_effectuee": false,
+  "meta_gemini": {
+    "match_score": 92,
+    "missing_keywords": [],
+    "profile_used": "devops",
+    "warnings": [
+      "Certaines technologies clés (Terraform, Terragrunt, Checkov, TFLint, Azure DevOps) proviennent de la section 'known' du YAML source."
+    ]
+  },
+  "audit": {
+    "checks": {
+      "summary_personnalise": true,
+      "summary_pas_copie_yaml": true,
+      "marine_exactement_3_bullets": true,
+      "equans_minimum_3_bullets": true,
+      "aucune_categorie_skills_vide": true,
+      "mobilite_presente_si_ville_differente": true,
+      "meta_present": true,
+      "bullets_max_12_mots": true,
+      "zero_hallucination_detectee": true,
+      "summary_moins_200_chars": true
+    },
+    "erreurs": [],
+    "score_conformite": 100,
+    "recommandations": [
+      "Le CV est parfaitement optimisé et conforme aux attentes de l'ATS.",
+      "Excellente intégration des mots-clés de l'offre (Terraform, Azure, GitHub Actions) et des soft skills demandées (adaptabilité, esprit d'équipe, persévérance) dans les expériences.",
+      "Pour l'entretien, il serait pertinent de préparer des exemples concrets liant la gestion d'infrastructures critiques aux enjeux de sécurité spécifiques du secteur pharmaceutique (Servier)."
+    ]
+  },
+  "score_final": 100
+}

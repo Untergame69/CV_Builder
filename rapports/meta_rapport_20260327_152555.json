@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-03-27T15:26:53.841490",
+  "entreprise": "servier",
+  "regeneration_effectuee": false,
+  "meta_gemini": {
+    "match_score": 90,
+    "missing_keywords": [],
+    "profile_used": "devops",
+    "warnings": []
+  },
+  "audit": {
+    "checks": {
+      "summary_personnalise": true,
+      "summary_pas_copie_yaml": true,
+      "marine_exactement_3_bullets": true,
+      "equans_minimum_3_bullets": true,
+      "aucune_categorie_skills_vide": true,
+      "mobilite_presente_si_ville_differente": true,
+      "meta_present": true,
+      "bullets_max_12_mots": true,
+      "zero_hallucination_detectee": true,
+      "summary_moins_200_chars": true
+    },
+    "erreurs": [],
+    "score_conformite": 100,
+    "recommandations": [
+      "Envisager de souligner davantage l'intérêt pour le secteur pharmaceutique ou les environnements de R&D dans le résumé ou la lettre de motivation pour une personnalisation accrue.",
+      "Intégrer plus explicitement les soft skills mentionnés dans l'offre d'emploi (ex: esprit d'analyse, adaptabilité, travail d'équipe) dans les descriptions d'expériences ou une section dédiée si le format le permet.",
+      "Revoir les descriptions des projets pour mettre en évidence les aspects d'innovation et de transformation, en lien avec le contexte de l'offre d'emploi (ex: R&D, évolution des architectures)."
+    ]
+  },
+  "score_final": 100
+}

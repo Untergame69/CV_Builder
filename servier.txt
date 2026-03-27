@@ -1,0 +1,74 @@
+À propos de l’offre d’emploi
+Date de parution: 17 mars 2026
+
+Ville: SURESNES
+
+Pays/Région: FR
+
+Type de contrat: Apprentissage
+
+N° offre: 11311
+
+Alternance Ingénieur DevOps (H / F)
+
+Nous sommes un groupe pharmaceutique à dimension humaine, international et indépendant, gouverné par une Fondation. Notre modèle, singulier, fait notre fierté mais, surtout, nous permet de servir pleinement notre vocation : « Engagés pour le progrès thérapeutique au bénéfice des patients ».
+
+Aujourd’hui leader mondial en cardiologie, nous avons choisi de devenir un acteur focalisé et innovant en oncologie d’ici 2030, en ciblant des cancers difficiles à traiter et en y consacrant plus de 70 % de notre budget R&D. Un défi que nous poursuivons en parallèle du développement de notre activité générique pour un accès à des soins de qualité pour tous, et à moindre coût.
+
+Nous ? 22 000 passionnés de plus de 50 nationalités, portés par un esprit d’entreprenariat. Chaque jour nous avançons avec et pour les patients, avec et pour nos équipes, portés par l’envie de prendre soin, d’oser, de nous développer, de nous engager pour être utiles à celles et ceux qui en ont besoin.
+
+Venez vivre et contribuez à faire vivre notre engagement #MovedByYou
+
+www.servier.com
+
+MISSIONS
+
+En tant qu’Ingénieur DevOps, vous participerez activement à concevoir des architectures cloud, dans un contexte d’innovation et transformation. Vos principales responsabilités incluront :
+
+Conception d’architecture cloud : Vous apprendrez à écrire des recettes pour le « provisionning » des services (terraform/terragrunt) sur une infrastructure Azure.
+CI/CD : Vous travaillerez sur la mise en place des pipelines de construction, de test et de déploiement des services (Azure Devops et Github Action)
+Collaboration : intégration d’une équipe pluridisciplinaire organisé dans une méthode agile
+
+Pourquoi nous rejoindre ? #HappyTrainees
+
+Nos étudiants sont nos meilleurs ambassadeurs. Nous sommes 1er au classement France HappyTrainees et de nouveau 2ème au classement mondial HappyTrainees 2024.
+
+Epanouissement professionnel, esprit de collaboration, équilibre vie pro-vie perso sont au cœur de notre proposition d’expérience. En intégrant notre équipe, vous bénéficiez de :
+
+Projets enrichissants et stimulants 
+Tuteurs engagés pour un accompagnement personnalisé 
+La convivialité avec des événements et une ambiance de travail dynamique (ex : Campus Welcome Session, séminaires, ateliers de développement personnel, …).
+
+Avantages :
+
+Télétravail 
+Restaurant d’entreprise
+Accès au CE
+Salle de sport dans nos locaux
+Avantages Groupe (intéressement et participation)
+
+Nous sommes engagés pour l’égalité des chances et le développement des talents dans toute leur diversité. Nous accordons autant de valeur à l’expérience qu’à l’envie de s’engager au quotidien pour être utile au progrès thérapeutique au bénéfice des patients. Si vous vous reconnaissez dans cette offre et ces quelques lignes, saisissez cette opportunité de nous rencontrer ! 
+
+#MovedByYou
+
+PROFIL
+
+Nous recherchons un(e) étudiant(e) passionné(e) par les nouvelles technologies et les infrastructures cloud, avec une forte envie d'apprendre et de s'investir dans un environnement dynamique.
+
+Formation : Parcours Ingénieur ou équivalent en informatique
+
+Compétences requises :
+
+Hard Skills : Infrastucture réseaux et sécurité, Infrastructure as Code
+
+Technologie : Terraform, terragrunt, TFlint, checkov, drift ….
+
+Soft Skills
+ Esprit d’analyse et de persévérance
+ Capacité d’écoute et sens de la communication (écrite et orale)
+ Excellentes qualités relationnelles et capacité à travailler en équipe
+ Agilité et Adaptabilité
+ Éthique
+ Empathie
+
+Nous sommes engagés pour l’égalité des chances et le développement des talents dans toute leur diversité. Nous accordons autant de valeur à l’expérience qu’à l’envie de s’engager au quotidien pour être utile au progrès thérapeutique au bénéfice des patients. Si vous vous reconnaissez dans cette offre et ces quelques lignes, saisissez cette opportunité de nous rencontrer.

@@ -1,0 +1,200 @@
+personal_info:
+  name: "Sébastien Marle"
+  email: "sebastien.marle.contact@gmail.com"
+  phone: "06 31 28 32 04"
+  location: "Lyon"
+  linkedin: "linkedin.com/in/sebastien-marle-22875a16a"
+  github: "github.com/Untergame69"
+  portfolio: "sebastienmarle.dev"
+  photo: "photo.jpg"
+ 
+profiles:
+  devops:
+    title: "Ingénieur Cloud & DevOps"
+    summary: "Ingénieur Cloud & DevOps passionné par l'écosystème Open Source et l'IaC. Fort de 3 ans d'expérience, je conçois des environnements automatisés et résilients (AWS, Azure) avec une approche Platform Engineering."
+  adminsys:
+    title: "Administrateur Systèmes & Réseaux"
+    summary: "Administrateur Systèmes & Réseaux avec 3 ans d'expérience. Spécialisé dans la gestion d'infrastructures hybrides, le déploiement réseau (Cisco, VLAN) et le monitoring proactif."
+ 
+skills:
+  # used_pro : utilisé en contexte professionnel ou projet perso significatif
+  # known    : formé, certifié, ou équivalent fonctionnel — défendable en entretien
+  # Le générateur peut piocher dans les deux selon le matching requis.
+ 
+  cloud:
+    used_pro: ["AWS", "Azure"]
+    known: ["GCP"]
+ 
+  iac_config:
+    used_pro: ["Ansible", "CloudFormation"]
+    known: ["Terraform", "Terragrunt", "Drift"]
+ 
+  ci_cd:
+    used_pro: ["GitLab CI", "GitHub Actions"]
+    known: ["Azure DevOps", "Jenkins"]
+ 
+  containers:
+    used_pro: ["Docker"]
+    known: ["Kubernetes", "EKS", "AKS", "Helm"]
+ 
+  os_virt:
+    used_pro: ["Linux (Ubuntu, Debian)", "Windows Server", "Proxmox"]
+    known: ["ESXi", "VMware"]
+ 
+  scripting:
+    used_pro: ["Python", "Bash"]
+    known: ["PowerShell"]
+ 
+  monitoring:
+    used_pro: ["Prometheus", "Grafana", "CloudWatch", "Zabbix", "PRTG"]
+    known: ["Datadog", "New Relic"]
+ 
+  network:
+    used_pro: ["TCP/IP", "VLAN", "QoS", "Firewall", "WireGuard", "Cisco", "Aruba"]
+    known: ["BGP", "OSPF"]
+ 
+  security:
+    used_pro: ["WAF", "VPC", "Security Groups", "IAM", "EntraID"]
+    known: ["Checkov", "TFLint", "Trivy"]
+ 
+  database:
+    used_pro: ["Aurora MySQL", "Redis", "TimescaleDB"]
+    known: ["PostgreSQL", "MongoDB"]
+ 
+  toip:
+    used_pro: ["Alcatel OXO", "Alcatel OXE"]
+    known: []
+ 
+  api_platform:
+    used_pro: ["API Gateway (AWS)"]
+    known: ["Gravitee", "Kong"]
+ 
+ 
+experiences:
+ 
+  - id: "marine"
+    company: "Marine Nationale"
+    role: "Immersion & Préparation Militaire"
+    start_date: "Janvier 2026"
+    end_date: "Présent"
+    bullets:
+      - text: "Développement de la résilience, gestion du stress et prise de décision rapide."
+        tags: ["soft_skills", "leadership", "all"]
+      - text: "Acquisition de rigueur militaire, discipline et esprit de corps."
+        tags: ["soft_skills", "teamwork", "all"]
+      - text: "Compréhension des impératifs de souveraineté et sécurité nationale."
+        tags: ["soft_skills", "security_mindset", "all"]
+ 
+  - id: "ecilia"
+    company: "Ecilia"
+    role: "Ingénieur DevOps"
+    start_date: "Septembre 2024"
+    end_date: "Août 2025"
+    context: "Éditeur SaaS Assurance, 100% AWS (EC2 Ubuntu), équipe Infrastructure, mode AGILE."
+    bullets:
+      - text: "Création d'environnements clients standardisés multi-stages (CloudFormation)."
+        tags: ["devops", "iac", "aws", "cloud"]
+      - text: "Développement d'un service self-service de provisionnement BDD (Aurora MySQL)."
+        tags: ["devops", "platform_engineering", "db", "automation"]
+      - text: "Optimisation des coûts via fonctions Lambda d'arrêt automatique d'instances (Python)."
+        tags: ["devops", "finops", "aws", "scripting"]
+      - text: "Sécurisation de l'infrastructure multi-compte (WAF, Security Groups, VPC, ALB)."
+        tags: ["devops", "security", "aws", "network"]
+      - text: "Administration des identités et accès développeurs (Azure EntraID, IAM AWS)."
+        tags: ["devops", "adminsys", "security", "azure", "iam"]
+      - text: "Résolution des incidents de production N1/N2/N3 (AWS Systems Manager)."
+        tags: ["devops", "support", "aws", "run"]
+      - text: "Maintenance et amélioration des pipelines CI/CD (GitLab CI)."
+        tags: ["devops", "cicd", "gitlab"]
+      - text: "Supervision de la production et alerting proactif (CloudWatch, Prometheus)."
+        tags: ["devops", "monitoring", "aws"]
+      - text: "Audit applicatif et conception d'une architecture cible agnostique (Docker)."
+        tags: ["devops", "architecture", "containers", "docker"]
+      - text: "POC de portabilité Azure via déploiement de clusters test (ARM, Terraform, AKS)."
+        tags: ["devops", "cloud", "azure", "terraform", "iac"]
+      - text: "Élaboration de la roadmap de migration vers l'orchestration (EKS/AKS)."
+        tags: ["devops", "cloud", "containers", "architecture"]
+ 
+  - id: "equans"
+    always_include: true
+    company: "Equans Bouygues"
+    role: "Technicien Réseau & Télécom"
+    start_date: "Septembre 2022"
+    end_date: "Août 2024"
+    context: "Équipe AuRA (5 personnes), clients B2B (Orange, Elkem chimie)."
+    bullets:
+      - text: "Déploiement et configuration d'équipements réseau (Cisco, Aruba, HP)."
+        tags: ["network", "hardware", "adminsys", "cisco"]
+      - text: "Configuration de VLANs et règles QoS pour la priorisation du trafic VoIP."
+        tags: ["network", "adminsys"]
+      - text: "Déploiement de solutions de téléphonie IP Alcatel pour PME (OXO, OXE)."
+        tags: ["network", "toip", "alcatel", "adminsys"]
+      - text: "Administration du serveur Windows Server local virtualisé sous Proxmox."
+        tags: ["adminsys", "windows", "proxmox"]
+      - text: "Supervision des infrastructures clients et résolution d'incidents (PRTG, Zabbix)."
+        tags: ["monitoring", "network", "adminsys", "support"]
+ 
+ 
+projects:
+ 
+  - id: "infra_trading"
+    title: "Infrastructure High-Frequency Trading"
+    start_date: "Octobre 2025"
+    end_date: "Décembre 2025"
+    context: "Infrastructure hybride On-premise/Cloud pour une IA de trading multi-équities temps réel."
+    bullets:
+      - text: "Conception d'une architecture hybride haute disponibilité (On-premise/AWS)."
+        tags: ["devops", "architecture", "cloud", "aws"]
+      - text: "Automatisation du déploiement bare-metal et hardening Ubuntu (Ansible)."
+        tags: ["devops", "adminsys", "ansible", "linux", "security"]
+      - text: "Conteneurisation des modèles d'IA de trading avec isolation stricte (Docker)."
+        tags: ["devops", "containers", "docker"]
+      - text: "Pipelines CI/CD pour le déploiement continu des modèles (GitHub Actions)."
+        tags: ["devops", "cicd", "github_actions"]
+      - text: "Sécurisation des accès d'administration à distance (VPN WireGuard)."
+        tags: ["network", "security", "adminsys"]
+      - text: "Observabilité complète et externalisation des logs critiques (Prometheus, AWS S3)."
+        tags: ["devops", "monitoring", "aws"]
+      - text: "Ingestion de données de marché et exécution d'ordres via API (Python, Alpaca)."
+        tags: ["scripting", "python", "api", "data"]
+ 
+  - id: "polymarket"
+    title: "Trading Bot & Pipeline Data"
+    start_date: "2026"
+    end_date: "Présent"
+    context: "Bot de collecte temps réel sur marchés Polymarket, serveur dédié Ubuntu."
+    bullets:
+      - text: "Architecture de collecte multi-containers temps réel (Docker, TimescaleDB)."
+        tags: ["devops", "data", "containers", "docker"]
+      - text: "Optimisation des requêtes sur 1.8M+ ticks et gestion du cache (Redis)."
+        tags: ["devops", "db", "performance"]
+      - text: "Reverse proxy sécurisé avec TLS automatique (Traefik, Let's Encrypt)."
+        tags: ["devops", "network", "security"]
+      - text: "Pipeline CI/CD de déploiement automatique sur serveur dédié (GitHub Actions)."
+        tags: ["devops", "cicd", "github_actions"]
+ 
+ 
+education:
+  - degree: "Master MSC Cybersécurité, Cloud, Systèmes Réseaux"
+    school: "ESTIAM"
+    dates: "2025 - 2026"
+    status: "En cours"
+  - degree: "Bachelor Système Réseau et Cloud"
+    school: "ESGI"
+    dates: "2024 - 2025"
+  - degree: "BTS SIO"
+    school: "ISITECH"
+    dates: "2022 - 2024"
+  - degree: "BAC S"
+    school: "Lycée Marcel Sembat"
+    dates: "2018"
+ 
+certifications:
+  - name: "AWS SysOps Administrator Associate"
+    date: "En cours"
+  - name: "Cisco CCNA 3"
+    date: "2025"
+  - name: "AWS Cloud Practitioner Fundamentals"
+    date: "2023"
+  - name: "Alcatel ACFE OXO Connect"
+    date: "2022"

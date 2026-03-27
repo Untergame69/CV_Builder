@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>CV {{ personal.name }}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1d4ed8;
+            --primary-dark: #1e3a8a;
+            --bg-main: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --accent: #3b82f6;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e2e8f0;
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page {
+            background: var(--bg-main);
+            width: 210mm;
+            min-height: 297mm;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ─── Banner ─── */
+        .cv-banner {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%) !important;
+            height: 135px;
+            padding: 0 35px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            color: #ffffff;
+            flex-shrink: 0;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .photo-wrapper {
+            flex-shrink: 0;
+            width: 108px;
+            height: 108px;
+            border-radius: 50%;
+            border: 3px solid rgba(255,255,255,0.75);
+            overflow: hidden;
+            background-color: rgba(255,255,255,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .photo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .photo-initials {
+            font-size: 22pt;
+            font-weight: 800;
+            color: #ffffff;
+        }
+
+        .banner-content { flex: 1; }
+        .banner-content h1 {
+            font-size: 23pt;
+            font-weight: 800;
+            margin: 0 0 4px 0;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            line-height: 1;
+        }
+        .banner-title {
+            font-size: 10.5pt;
+            font-weight: 600;
+            color: rgba(255,255,255,0.8);
+            margin: 0 0 8px 0;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .banner-objective {
+            font-size: 8.5pt;
+            line-height: 1.45;
+            color: rgba(255,255,255,0.88);
+            margin: 0;
+            max-width: 420px;
+        }
+
+        /* ─── Body layout ─── */
+        .cv-body {
+            flex: 1;
+            display: flex;
+        }
+
+        /* ─── Sidebar (fond blanc) ─── */
+        .cv-sidebar {
+            background-color: #ffffff !important;
+            width: 33%;
+            color: #1e293b;
+            padding: 20px 16px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            /* Trait bleu vertical côté droit */
+            border-right: 3px solid var(--primary);
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        .sidebar-section { display: flex; flex-direction: column; gap: 7px; }
+
+        .section-label {
+            font-size: 7.5pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 4px;
+        }
+
+        /* ── Contact ── */
+        .contact-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .contact-list li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 7.8pt;
+            color: #374151;
+            word-break: break-all;
+        }
+        .contact-list li i {
+            color: var(--primary);
+            font-size: 9.5pt;
+            width: 15px;
+            flex-shrink: 0;
+            text-align: center;
+        }
+        .contact-list a {
+            color: #374151;
+            text-decoration: none;
+        }
+
+        /* ── Skills ── */
+        .skills-group { margin-bottom: 7px; }
+        .skills-group-label {
+            font-size: 6.8pt;
+            font-weight: 600;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 4px;
+        }
+        .skills-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        /* Pill texte (pas de logo) */
+        .skill-pill {
+            background-color: #eff6ff;
+            color: #1e40af;
+            font-size: 7.5pt;
+            font-weight: 500;
+            padding: 2px 8px;
+            border-radius: 4px;
+            border: 1px solid #bfdbfe;
+            line-height: 1.6;
+        }
+
+        /* Pill avec logo */
+        .skill-pill-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background-color: #eff6ff;
+            border: 1px solid #bfdbfe;
+            border-radius: 4px;
+            padding: 3px 7px;
+            line-height: 1;
+        }
+        .tech-logo {
+            width: 14px;
+            height: 14px;
+            object-fit: contain;
+            flex-shrink: 0;
+            display: block;
+        }
+        /* Texte invisible pour les ATS — reste dans la couche texte du PDF */
+        .ats-hidden {
+            font-size: 1pt;
+            color: transparent;
+            line-height: 0;
+            user-select: none;
+            pointer-events: none;
+        }
+
+        /* ── Langues ── */
+        .lang-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 8.5pt;
+            color: #374151;
+        }
+        .lang-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background-color: var(--accent);
+            flex-shrink: 0;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        /* ─── Main ─── */
+        .cv-main {
+            width: 67%;
+            padding: 22px 26px;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .main-section { display: flex; flex-direction: column; gap: 8px; }
+
+        .main-section-label {
+            font-size: 7.5pt;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 4px;
+        }
+
+        /* Experiences */
+        .experience-block { margin-bottom: 9px; }
+        .exp-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 2px; }
+        .exp-role { font-weight: 700; font-size: 9.5pt; color: #0f172a; }
+        .exp-company { color: var(--primary); font-weight: 700; }
+        .exp-dates {
+            font-size: 7.5pt;
+            color: #ffffff;
+            background-color: var(--primary);
+            padding: 1px 8px;
+            border-radius: 10px;
+            font-weight: 600;
+            white-space: nowrap;
+            flex-shrink: 0;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+        ul.exp-bullets { list-style: none; margin: 3px 0 0 0; padding: 0; }
+        ul.exp-bullets li {
+            font-size: 8.5pt;
+            line-height: 1.45;
+            color: #374151;
+            margin-bottom: 2px;
+            padding-left: 12px;
+            position: relative;
+            text-align: justify;
+        }
+        ul.exp-bullets li::before {
+            content: "▸";
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+            font-size: 8pt;
+        }
+
+        /* Education */
+        .edu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+            gap: 10px;
+        }
+        .edu-degree { font-weight: 700; font-size: 9pt; color: #0f172a; flex: 1; }
+        .edu-school { font-size: 8pt; color: var(--text-muted); white-space: nowrap; text-align: right; }
+
+        /* Certifications */
+        .cert-grid { display: flex; flex-direction: column; gap: 4px; }
+        .cert-item { display: flex; justify-content: space-between; align-items: center; }
+        .cert-name { font-size: 8.5pt; font-weight: 600; color: #1e293b; }
+        .cert-date { font-size: 7.5pt; color: var(--text-muted); }
+
+        @media print {
+            body { background: none; padding: 0; }
+            .page { box-shadow: none; margin: 0; border: none; }
+            @page { size: A4; margin: 0; }
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <!-- ═══ BANNER ═══ -->
+    <header class="cv-banner">
+        <div class="photo-wrapper">
+            {% if personal.photo_b64 %}
+            <img src="{{ personal.photo_b64 }}" alt="Photo de {{ personal.name }}">
+            {% else %}
+            <span class="photo-initials">SM</span>
+            {% endif %}
+        </div>
+        <div class="banner-content">
+            <h1>{{ personal.name }}</h1>
+            <p class="banner-title">{{ profile.title }}</p>
+            <p class="banner-objective">{{ profile.summary }}</p>
+        </div>
+    </header>
+
+    <!-- ═══ BODY ═══ -->
+    <div class="cv-body">
+
+        <!-- ── SIDEBAR ── -->
+        <aside class="cv-sidebar">
+
+            <!-- CONTACT (en haut) -->
+            <div class="sidebar-section">
+                <div class="section-label">Contact</div>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i><span>{{ personal.phone }}</span></li>
+                    <li><i class="fas fa-envelope"></i><span>{{ personal.email }}</span></li>
+                    <li><i class="fas fa-map-marker-alt"></i><span>{{ personal.location }}</span></li>
+                    <li><i class="fab fa-linkedin"></i><a href="https://{{ personal.linkedin }}">{{ personal.linkedin }}</a></li>
+                    <li><i class="fab fa-github"></i><a href="https://{{ personal.github }}">{{ personal.github }}</a></li>
+                    {% if personal.portfolio %}
+                    <li><i class="fas fa-globe"></i><a href="https://{{ personal.portfolio }}">{{ personal.portfolio }}</a></li>
+                    {% endif %}
+                </ul>
+            </div>
+
+            <!-- COMPÉTENCES avec logos -->
+            <div class="sidebar-section">
+                <div class="section-label">Compétences</div>
+
+                {# ── Map tech → logo devicons CDN ── #}
+                {% set LOGOS = {
+                    "AWS":                    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg",
+                    "Azure":                  "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg",
+                    "Terraform":              "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg",
+                    "Ansible":                "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg",
+                    "Docker":                 "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
+                    "Kubernetes":             "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg",
+                    "EKS":                    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg",
+                    "AKS":                    "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg",
+                    "GitLab CI":              "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg",
+                    "GitHub Actions":         "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg",
+                    "Python":                 "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+                    "Bash":                   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg",
+                    "PowerShell":             "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg",
+                    "Linux (Ubuntu, Debian)": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
+                    "Linux":                  "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
+                    "Windows Server":         "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg",
+                    "Prometheus":             "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg",
+                    "Grafana":                "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg",
+                    "PostgreSQL":             "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
+                    "Redis":                  "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg",
+                    "Aurora MySQL":           "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg",
+                    "CloudWatch":             "https://cdn.simpleicons.org/amazoncloudwatch/FF9900",
+                    "Proxmox":                "https://cdn.simpleicons.org/proxmox/E57000",
+                    "TimescaleDB":            "https://cdn.simpleicons.org/timescale/FDB515",
+                    "Zabbix":                 "https://cdn.simpleicons.org/zabbix/CC0000",
+                    "Grafana":                "https://cdn.simpleicons.org/grafana/F46800",
+                    "Terragrunt":             "https://cdn.simpleicons.org/terragrunt/7B42BC",
+                    "Azure DevOps":           "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg",
+                    "Helm":                   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg",
+                    "Drift":                  "https://cdn.simpleicons.org/hashicorp/000E4D"
+                } %}
+
+                {% for category, items in skills.items() %}
+                <div class="skills-group">
+                    <div class="skills-group-label">{{ category | replace('_', ' ') }}</div>
+                    <div class="skills-pills">
+                        {% for item in items %}
+                        {% if item in LOGOS %}
+                        <span class="skill-pill skill-pill-logo">
+                            <img src="{{ LOGOS[item] }}" class="tech-logo" alt="{{ item }}"
+                                 onerror="var p=this.parentElement;p.className='skill-pill';p.innerHTML=this.alt;">
+                            <span class="ats-hidden">{{ item }}</span>
+                        </span>
+                        {% else %}
+                        <span class="skill-pill">{{ item }}</span>
+                        {% endif %}
+                        {% endfor %}
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- LANGUES -->
+            <div class="sidebar-section">
+                <div class="section-label">Langues</div>
+                <div class="lang-item"><div class="lang-dot"></div>Français — Natif</div>
+                <div class="lang-item"><div class="lang-dot"></div>Anglais — B2</div>
+            </div>
+
+        </aside>
+
+        <!-- ── MAIN ── -->
+        <main class="cv-main">
+
+            <div class="main-section">
+                <div class="main-section-label">Expériences</div>
+                {% for exp in experiences %}
+                <div class="experience-block">
+                    <div class="exp-header">
+                        <span class="exp-role">{{ exp.role }} — <span class="exp-company">{{ exp.company }}</span></span>
+                        <span class="exp-dates">{{ exp.start_date }} – {{ exp.end_date }}</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        {% for bullet in exp.bullets %}
+                        <li>{{ bullet.text }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="main-section">
+                <div class="main-section-label">Projets</div>
+                {% for proj in projects %}
+                <div class="experience-block">
+                    <div class="exp-header">
+                        <span class="exp-role">{{ proj.title }}</span>
+                        <span class="exp-dates">{{ proj.start_date }} – {{ proj.end_date }}</span>
+                    </div>
+                    <ul class="exp-bullets">
+                        {% for bullet in proj.bullets %}
+                        <li>{{ bullet.text }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="main-section">
+                <div class="main-section-label">Formations</div>
+                {% for edu in education %}
+                <div class="edu-item">
+                    <span class="edu-degree">{{ edu.degree }}</span>
+                    <span class="edu-school">{{ edu.school }} · {{ edu.dates }}</span>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="main-section">
+                <div class="main-section-label">Certifications</div>
+                <div class="cert-grid">
+                    {% for cert in certifications %}
+                    <div class="cert-item">
+                        <span class="cert-name">{{ cert.name }}</span>
+                        <span class="cert-date">{{ cert.date }}</span>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+        </main>
+    </div>
+</div>
+</body>
+</html>

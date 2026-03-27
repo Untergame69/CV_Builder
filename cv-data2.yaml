@@ -1,0 +1,125 @@
+personal_info:
+  name: "Sébastien Marle"
+  email: "sebastien.marle.contact@gmail.com"
+  phone: "06 31 28 32 04"
+  location: "Lyon"
+  linkedin: "linkedin.com/in/sebastien-marle-22875a16a"
+  github: "github.com/Untergame69"
+  portfolio: "sebastienmarle.dev"
+  photo: "photo.jpg"
+
+profiles:
+  devops: 
+    title: "Ingénieur Cloud & DevOps"
+    summary: "Ingénieur Cloud & DevOps passionné par l'écosystème Open Source et l'IaC. Fort de 3 ans d'expérience, je conçois des environnements automatisés et résilients (AWS, Azure) avec une approche Platform Engineering."
+  adminsys:
+    title: "Administrateur Systèmes & Réseaux"
+    summary: "Administrateur Systèmes & Réseaux avec 3 ans d'expérience. Spécialisé dans la gestion d'infrastructures hybrides, le déploiement réseau (Cisco, VLAN) et le monitoring proactif."
+
+skills:
+  cloud: ["AWS", "Azure"]
+  iac_config: ["Terraform", "Ansible", "CloudFormation"]
+  ci_cd: ["GitLab CI", "GitHub Actions"]
+  containers: ["Docker", "Kubernetes", "EKS"]
+  os_virt: ["Linux (Ubuntu, Debian)", "Windows Server", "Proxmox"]
+  scripting: ["Python", "Bash", "PowerShell"]
+  monitoring: ["Prometheus", "Grafana", "CloudWatch"]
+  network: ["TCP/IP", "VLAN", "Cisco"]
+  database: ["PostgreSQL", "Aurora MySQL", "Redis"]
+
+experiences:
+
+  - id: "marine"
+    company: "Marine Nationale"
+    role: "Immersion & Préparation Militaire"
+    start_date: "Janvier 2026"
+    end_date: "Présent"
+    bullets:
+      - text: "Développement de la résilience, gestion du stress et prise de décision rapide en situation d'effort."
+        tags: ["soft_skills", "leadership", "all"]
+      - text: "Acquisition de standards de rigueur, de discipline et d'esprit de corps."
+        tags: ["soft_skills", "teamwork", "all"] 
+
+
+  - id: "ecilia"
+    company: "Ecilia"
+    role: "Ingénieur DevOps"
+    start_date: "Septembre 2024"
+    end_date: "Août 2025"
+    bullets:
+      - text: "Déploiement IaC d'environnements clients (AWS CloudFormation)"
+        tags: ["devops", "cloud", "aws", "iac"]
+      - text: "Automatisation du provisionnement BDD (Aurora MySQL)"
+        tags: ["devops", "db", "mysql", "automation"]
+      - text: "Optimisation FinOps avec AWS Lambda (Python/Bash)"
+        tags: ["devops", "cloud", "aws", "finops", "scripting"]
+      - text: "Sécurisation de l'infrastructure AWS (WAF, VPC, ALB)"
+        tags: ["devops", "cloud", "aws", "security", "network"]
+      - text: "Supervision de la production (CloudWatch, Prometheus)"
+        tags: ["devops", "adminsys", "monitoring", "aws"]
+      - text: "POC de migration cloud vers Azure (Terraform, EKS/AKS)"
+        tags: ["devops", "cloud", "azure", "terraform", "containers"]
+      - text: "Maintenance des pipelines CI/CD (GitLab CI)"
+        tags: ["devops", "cicd", "gitlab"]
+
+  - id: "equans"
+    always_include: true
+    company: "Equans Bouygues"
+    role: "Technicien Réseau & Télécom"
+    start_date: "Septembre 2022"
+    end_date: "Août 2024"
+    bullets:
+      - text: "Déploiement et configuration physique d'équipements réseau (Cisco, Aruba, HP)."
+        tags: ["network", "hardware", "adminsys", "cisco"]
+      - text: "Configuration de VLANs et intégration de règles QoS pour la priorisation du trafic VoIP."
+        tags: ["network", "adminsys"]
+      - text: "Administration d'un serveur local Windows Server virtualisé sous Proxmox."
+        tags: ["adminsys", "os_virt", "windows", "proxmox"]
+      - text: "Supervision des infrastructures clients B2B avec PRTG et Zabbix."
+        tags: ["monitoring", "network", "adminsys", "support"]
+
+
+projects:
+  - id: "infra_trading"
+    title: "Infrastructure High-Frequency Trading"
+    start_date: "Octobre 2025"
+    end_date: "Décembre 2025"
+    bullets:
+      - text: "Conception d'une architecture hybride (On-premise/AWS) haute disponibilité."
+        tags: ["devops", "architecture", "cloud", "aws"]
+      - text: "Automatisation du déploiement bare-metal et hardening Ubuntu via playbooks Ansible."
+        tags: ["devops", "adminsys", "ansible", "linux", "security"]
+      - text: "Conteneurisation des modèles d'IA de trading sous Docker avec isolation stricte."
+        tags: ["devops", "containers", "docker"]
+      - text: "Ingestion de données de marché via scripts Python et intégration d'API (Alpaca, Massive)."
+        tags: ["scripting", "python", "api", "data"]
+      - text: "Mise en place de pipelines CI/CD avec GitHub Actions pour le déploiement continu."
+        tags: ["devops", "cicd", "github_actions"]
+      - text: "Sécurisation des accès d'administration à distance via tunnel VPN WireGuard."
+        tags: ["network", "security", "adminsys"]
+
+  - id: "polymarket"
+    title: "Trading Bot & Pipeline Data"
+    start_date: "2026"
+    end_date: "Présent"
+    bullets:
+      - text: "Développement d'une architecture de collecte multi-containers temps réel avec Docker."
+        tags: ["devops", "data", "containers", "docker"]
+      - text: "Optimisation des requêtes sur une base TimescaleDB (1.8M+ ticks) et gestion d'un cache Redis."
+        tags: ["devops", "db", "sql", "performance"]
+
+education:
+  - degree: "Bachelor Système Réseau et Cloud"
+    school: "ESGI"
+    dates: "2024 - 2025"
+  - degree: "BTS SIO"
+    school: "ISITECH"
+    dates: "2022 - 2024"
+
+certifications:
+  - name: "AWS SysOps Administrator Associate"
+    date: "En cours"
+  - name: "Cisco CCNA 3"
+    date: "2025"
+  - name: "AWS Cloud Practitioner Fundamentals"
+    date: "2023"

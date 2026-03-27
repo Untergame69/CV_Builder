@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-03-27T18:01:56.801958",
+  "entreprise": "servier",
+  "regeneration_effectuee": false,
+  "meta_gemini": {
+    "match_score": 92,
+    "missing_keywords": [],
+    "profile_used": "devops",
+    "warnings": [
+      "Certaines technologies clés de l'offre (Terraform, Terragrunt, Azure DevOps, Checkov, TFLint, Drift) sont issues de la section 'known' du YAML source."
+    ]
+  },
+  "audit": {
+    "checks": {
+      "summary_personnalise": true,
+      "summary_pas_copie_yaml": true,
+      "marine_exactement_3_bullets": true,
+      "equans_minimum_3_bullets": true,
+      "aucune_categorie_skills_vide": true,
+      "mobilite_presente_si_ville_differente": true,
+      "meta_present": true,
+      "bullets_max_12_mots": true,
+      "zero_hallucination_detectee": true,
+      "summary_moins_200_chars": true
+    },
+    "erreurs": [],
+    "score_conformite": 100,
+    "recommandations": [
+      "Intégrer des métriques quantitatives dans les expériences pour illustrer l'impact des actions (ex: temps gagné grâce au CI/CD, taille de l'infrastructure gérée).",
+      "Expliciter davantage les soft skills mentionnées dans l'offre (agilité, empathie, communication) au sein des descriptions de projets ou d'expériences."
+    ]
+  },
+  "score_final": 100
+}

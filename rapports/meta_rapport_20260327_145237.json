@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-03-27T14:53:24.827984",
+  "entreprise": "servier",
+  "regeneration_effectuee": true,
+  "meta_gemini": {
+    "match_score": 80,
+    "missing_keywords": [
+      "drift"
+    ],
+    "profile_used": "devops",
+    "warnings": []
+  },
+  "audit": {
+    "checks": {},
+    "erreurs": [
+      "Audit indisponible : Cannot send a request, as the client has been closed."
+    ],
+    "score_conformite": -1,
+    "recommandations": [
+      "Relancer l'audit manuellement si nécessaire."
+    ]
+  },
+  "score_final": -1
+}

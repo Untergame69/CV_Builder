@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-03-27T14:54:34.258464",
+  "entreprise": "servier",
+  "regeneration_effectuee": false,
+  "meta_gemini": {
+    "match_score": 82,
+    "missing_keywords": [
+      "drift"
+    ],
+    "profile_used": "devops",
+    "warnings": []
+  },
+  "audit": {
+    "checks": {
+      "summary_personnalise": true,
+      "summary_pas_copie_yaml": true,
+      "marine_exactement_3_bullets": true,
+      "equans_minimum_3_bullets": true,
+      "aucune_categorie_skills_vide": true,
+      "mobilite_presente_si_ville_differente": true,
+      "meta_present": true,
+      "bullets_max_12_mots": true,
+      "zero_hallucination_detectee": true
+    },
+    "erreurs": [],
+    "score_conformite": 100,
+    "recommandations": [
+      "Incorporer le mot-clé 'drift' si pertinent et maîtrisé, car il est explicitement mentionné dans l'offre d'emploi comme une technologie requise et listé dans les 'missing_keywords'.",
+      "Bien que les bullets respectent la limite de 12 mots, viser une concision maximale pour les plus longs (comme ceux de 12 mots) afin d'améliorer la lecture rapide."
+    ]
+  },
+  "score_final": 100
+}
